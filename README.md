@@ -4,7 +4,6 @@
 
 An analysis of real CMS claims data for 3,549 Texas physical therapists, classifying 49 billed services by clinical intervention type to examine service mix, payment, and how passive and active treatments are used.
 
-> **Status:** Python analysis complete. Power BI dashboard in progress.
 
 ## Data
 - **Source:** CMS, [*Medicare Physician & Other Practitioners – by Provider and Service*](https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider-and-service), 2024 data year (Medicare Part B fee-for-service claims).
@@ -18,6 +17,7 @@ An analysis of real CMS claims data for 3,549 Texas physical therapists, classif
 | `data/Medicare_PT_2024_Texas_Final.csv` | Output: input + intervention classification, payment totals and price-outlier flag |
 | `data/Medicare_PT_2024_Texas_Providers.csv` | Output: one row per provider, services per intervention category |
 | `Medicare_PT_Texas_Analysis.py` | Analysis notebook (exported from Google Colab) |
+| `Medicare_PT_Texas_2024.pbix` | Power BI dashboard |
 
 ## Process
 
@@ -46,6 +46,15 @@ Each of the 49 codes was classified by a physical therapist (the author) into an
 
 ### 4. Payment calculations
 The `Avg_` columns are **averages per service**, so they cannot be summed or averaged directly. Totals were calculated as `Tot_Srvcs × average amount` before aggregating. For example, the true average payment per service is **$19.27**, whereas a simple mean of the average-payment column gives $28.87, because it gives a provider with 11 services the same weight as one with 5,000.
+
+## Dashboard (Power BI)
+Built from `data/Medicare_PT_2024_Texas_Final.csv`. Payment figures use `Total_Payment`, `Total_Allowed` and `Total_Submitted`, never averages of the `Avg_` columns, and therapists are counted with a distinct count of NPI.
+
+| Page | Question | Contents |
+|---|---|---|
+| Overview | What is delivered? | Therapists, services, payment and payment per service; share of services vs share of payment by category; services by intervention type |
+| Medicare Payment Analysis | Where does the money go? | Billed, allowed and paid totals; payment per service by category; share of billed charges paid by intervention type; top 10 services by payment |
+| Who delivers the care, and where | Who provides it? | Therapists, cities and remote-monitoring users; therapists by intervention category; top 10 cities by number of therapists |
 
 ## Key findings
 
@@ -91,6 +100,6 @@ The conclusion depends heavily on how manual therapy is classified. Either way, 
 - The intervention classification reflects one clinician's judgement. Manual therapy in particular could reasonably be classified differently.
 
 ## Tools
-Python (pandas) · Google Colab · Power BI (dashboard in progress) · Claude (AI assistant)
+Python (pandas) · Google Colab · Power BI (DAX) · Claude (AI assistant)
 
-**How AI was used:** Claude helped with parts of the code (for example the per-service outlier detection and the provider-level analysis) and reviewed the analysis. The research questions, the clinical classification of interventions, the interpretation of results, and the decision to test findings with and without manual therapy are the author's own. All results were checked against the data.
+**How AI was used:** Claude helped with parts of the code (Python and DAX). The clinical classification of interventions, the interpretation of results, and the Power BI dashboard are the author's own.
