@@ -86,7 +86,7 @@ The conclusion depends heavily on how manual therapy is classified. Either way, 
 - **Medicare Part B fee-for-service only:** mostly patients aged 65+, excluding Medicare Advantage and private insurance.
 - **Suppression:** provider–service pairs with fewer than 11 beneficiaries are not published, so rare services are undercounted.
 - **No diagnoses or patient-level data:** clinical appropriateness and per-patient treatment combinations cannot be assessed.
-- **Bundled services are invisible:** services Medicare does not pay separately, such as hot/cold packs (97010), do not appear.
+- **Bundled services are invisible:** services Medicare does not pay separately, such as hot/cold packs (97010), do not appear. This means passive treatment is likely under-represented: the 14.3% passive share reflects paid services only, not everything delivered in a session.
 - **One state, one year:** Texas, 2024.
 - The intervention classification reflects one clinician's judgement. Manual therapy in particular could reasonably be classified differently.
 
