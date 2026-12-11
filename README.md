@@ -91,4 +91,6 @@ The conclusion depends heavily on how manual therapy is classified. Either way, 
 - The intervention classification reflects one clinician's judgement. Manual therapy in particular could reasonably be classified differently.
 
 ## Tools
-Python (pandas) · Google Colab · Power BI (dashboard in progress)
+Python (pandas) · Google Colab · Power BI (dashboard in progress) · Claude (AI assistant)
+
+**How AI was used:** Claude helped with parts of the code (for example the per-service outlier detection and the provider-level analysis) and reviewed the analysis. The research questions, the clinical classification of interventions, the interpretation of results, and the decision to test findings with and without manual therapy are the author's own. All results were checked against the data.
