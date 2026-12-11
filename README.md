@@ -5,6 +5,8 @@
 An analysis of real CMS claims data for 3,549 Texas physical therapists, classifying 49 billed services by clinical intervention type to examine service mix, payment, and how passive and active treatments are used.
 
 
+![Dashboard overview](screenshots/overview.png)
+
 ## Data
 - **Source:** CMS, [*Medicare Physician & Other Practitioners – by Provider and Service*](https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider-and-service), 2024 data year (Medicare Part B fee-for-service claims).
 - **Filters:** provider type *Physical Therapist in Private Practice*, state = Texas.
@@ -18,6 +20,7 @@ An analysis of real CMS claims data for 3,549 Texas physical therapists, classif
 | `data/Medicare_PT_2024_Texas_Providers.csv` | Output: one row per provider, services per intervention category |
 | `Medicare_PT_Texas_Analysis.py` | Analysis notebook (exported from Google Colab) |
 | `Medicare_PT_Texas_2024.pbix` | Power BI dashboard |
+| `screenshots/` | Images of the three dashboard pages |
 
 ## Process
 
@@ -55,6 +58,14 @@ Built from `data/Medicare_PT_2024_Texas_Final.csv`. Payment figures use `Total_P
 | Overview | What is delivered? | Therapists, services, payment and payment per service; share of services vs share of payment by category; services by intervention type |
 | Medicare Payment Analysis | Where does the money go? | Billed, allowed and paid totals; payment per service by category; share of billed charges paid by intervention type; top 10 services by payment |
 | Who delivers the care, and where | Who provides it? | Therapists, cities and remote-monitoring users; therapists by intervention category; top 10 cities by number of therapists |
+
+<details>
+<summary>Screenshots of the other pages</summary>
+
+![Medicare Payment Analysis](screenshots/payment.png)
+![Who delivers the care, and where](screenshots/providers.png)
+
+</details>
 
 ## Key findings
 
