@@ -68,7 +68,7 @@ Therapeutic exercises alone are 58% of all services. Device-based treatments are
 
 | | Including manual therapy | Excluding manual therapy |
 |---|---|---|
-| Providers using any passive treatment | 2,633 | 650 |
+| Providers using any passive treatment | 2,633 | 671 |
 | Passive treatment with no active treatment | 2 | 0 |
 | More passive than active services | 53 | 3 |
 
