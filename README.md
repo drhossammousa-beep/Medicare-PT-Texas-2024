@@ -53,19 +53,20 @@ The `Avg_` columns are **averages per service**, so they cannot be summed or ave
 ## Dashboard (Power BI)
 Built from `data/Medicare_PT_2024_Texas_Final.csv`. Payment figures use `Total_Payment`, `Total_Allowed` and `Total_Submitted`, never averages of the `Avg_` columns, and therapists are counted with a distinct count of NPI.
 
-| Page | Question | Contents |
-|---|---|---|
-| Overview | What is delivered? | Therapists, services, payment and payment per service; share of services vs share of payment by category; services by intervention type |
-| Medicare Payment Analysis | Where does the money go? | Billed, allowed and paid totals; payment per service by category; share of billed charges paid by intervention type; top 10 services by payment |
-| Who delivers the care, and where | Who provides it? | Therapists, cities and remote-monitoring users; therapists by intervention category; top 10 cities by number of therapists |
+Three pages, each answering one question:
 
-<details>
-<summary>Screenshots of the other pages</summary>
+**1. Overview: what is delivered?**
+Therapists, services, payment and payment per service; share of services vs share of payment by category; services by intervention type. *(Shown at the top of this page.)*
+
+**2. Medicare Payment Analysis: where does the money go?**
+Billed, allowed and paid totals; payment per service by category; share of billed charges paid by intervention type; top 10 services by payment.
 
 ![Medicare Payment Analysis](screenshots/payment.png)
-![Who delivers the care, and where](screenshots/providers.png)
 
-</details>
+**3. Who delivers the care, and where: who provides it?**
+Therapists, cities and remote-monitoring users; therapists by intervention category; top 10 cities by number of therapists.
+
+![Who delivers the care, and where](screenshots/providers.png)
 
 ## Key findings
 
